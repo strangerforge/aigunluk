@@ -10,11 +10,11 @@
 
 *Yapay zeka ekosisteminden anlık gelişmeler ve özetler sunan, tam makale içeriğine dayalı kapsamlı Türkçe haber platformu.*
 
-🇬🇧 [**English**](./README.md) · 🇹🇷 **Türkçe**
+[**English**](./README.md) · **Türkçe**
 
 <br/>
 
-<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1%20Platform-aigunluk.vercel.app-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı Platform" /></a>&nbsp;<a href="https://github.com/strangerforge/aigunluk/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/aigunluk?style=for-the-badge&color=6366F1&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-PWA%20%E2%80%A2%20Web-0070F3?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA & Web" />&nbsp;<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Geli%C5%9Ftirici-@strangerforge-181717?style=for-the-badge&logo=github&logoColor=white" alt="Geliştirici" /></a>
+<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1%20Platform-aigunluk.vercel.app-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı Platform" /></a>&nbsp;<a href="https://github.com/strangerforge/aigunluk/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/aigunluk?style=for-the-badge&color=6366F1&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-PWA%20%E2%80%A2%20Web-0070F3?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA & Web" />
 
 <br/><br/>
 
@@ -68,6 +68,6 @@ AI Günlük'ü uygulama mağazalarına ihtiyaç duymadan doğrudan telefonunuza 
 
 <div align="center">
 
-<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Geli%C5%9Ftirici-strangerforge-181717?style=flat-square&logo=github" alt="Geliştirici" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep"><img src="https://img.shields.io/badge/A%C3%A7%C4%B1k%20Kaynak-Engramkeep-10B981?style=flat-square&logo=pypi&logoColor=white" alt="Engramkeep" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz"><img src="https://img.shields.io/badge/Mobil-Niyaz-1B6B4A?style=flat-square&logo=capacitor&logoColor=white" alt="Niyaz" /></a>
+<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Geli%C5%9Ftirici-strangerforge-181717?style=flat-square&logo=github" alt="Geliştirici" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep"><img src="https://img.shields.io/badge/A%C3%A7%C4%B1k%20Kaynak-Engramkeep-10B981?style=flat-square&logo=pypi&logoColor=white" alt="Engramkeep" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz"><img src="https://img.shields.io/badge/Mobil-Niyaz-1B6B4A?style=flat-square&logo=capacitor&logoColor=white" alt="Niyaz" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/PWA-DocFix-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="DocFix" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/Mobil-Refik-D4A238?style=flat-square&logo=android&logoColor=white" alt="Refik" /></a>
 
 </div>
