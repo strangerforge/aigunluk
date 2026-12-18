@@ -42,11 +42,11 @@ Geleneksel haber sitelerinin aksine tık tuzağı (clickbait) başlıklara ve y�
 | :--- | :--- |
 | 🤖 **Otonom AI Kürasyonu** | Global ve yerel teknoloji ekosistemini otomatik tarar ve etkileşim skoruna göre önem sırasına dizer. |
 | 💡 **Kapsamlı Türkçe Özetler** | Her haberin tam metnini okuyup analiz ederek kalıp maddeler yerine 5–7 cümlelik yoğun ve net Türkçe özet sunar. |
-| 🔥 **Sosyal Radar (YouTube &amp; X)** | Sosyal medyada en çok ses getiren yapay zeka gelişmelerini ve tartışmaları tam haber bağlamıyla akışa dahil eder. |
-| ⚡ **Manşet Bento Vitrini &amp; Öne Çıkanlar** | Günün en yüksek etkileşim alan lider haberini manşete taşır ve dönemsel öne çıkan gelişmeleri sıralar. |
-| 📱 **PWA &amp; Çevrimdışı Okuma** | Telefon ve masaüstüne doğrudan uygulama olarak yüklenebilir. Çevrimdışı desteğiyle internet olmadan da son bülten okunabilir. |
-| 📂 **Kategori &amp; Akıllı Filtreleme** | Büyük Dil Modelleri, Açık Kaynak &amp; Kod, Bilimsel Araştırma, Yapay Zeka Araçları ve Sektör &amp; Yatırım kategorilerine anında erişim. |
-| 📰 **İsviçre Editoryal Tasarım** | Yüksek okunabilirlik odaklı Sıcak Fildişi açık tema, Karbon Koyu gece modu ve yalın tipografik arayüz. |
+| 📈 **Trendler ve Yayın Arşivi** | Günlük/haftalık/aylık/yıllık en çok etkileşim alan ilk 20 gelişme (`Trendler`) ve 85+ günlük geçmiş edisyonu içeren `Arşiv` görünümü. |
+| 🔥 **Sosyal Radar (YouTube &amp; X)** | Sosyal medyada ve forumlarda en çok ses getiren yapay zeka gelişmelerini ilgi puanıyla akışa dahil eder. |
+| 🏢 **Kurum ve Yayıncı Amblemleri** | Google/Gemini, OpenAI, Anthropic, Meta, DeepSeek, Apple, Tesla ve haber kaynakları için vektör amblemler ile kurum/kaynak filtreleri. |
+| 📱 **PWA, Sesli Okuma &amp; Kaydetme** | Tarayıcıdan yüklenebilir PWA, Türkçe sesli özet dinleme ve arşiv kurtarma destekli yer imi yönetimi sunar. |
+| 📰 **Kurumsal Editoryal Tasarım** | Kurumsal Lacivert (`#14284B`), Sıcak Turuncu (`#CF4500`) editoryal vurgu ve yüksek kontrastlı gece moduyla yalın tipografi. |
 
 ---
 

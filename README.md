@@ -44,11 +44,11 @@ Instead of clickbait headlines or shallow one-liners, its automated pipeline mon
 | :--- | :--- |
 | 🤖 **Autonomous AI Curation** | Continuously scans global and local AI ecosystems and ranks stories by relevance and engagement signals. |
 | 💡 **Full-Article Turkish Briefings** | Reads and distills complete source articles into structured 5–7 sentence Turkish summaries without filler. |
-| 🔥 **Social Radar (YouTube &amp; X)** | Surfaces high-signal AI discussions and launches from social platforms with full editorial context. |
-| ⚡ **Headline Bento &amp; Highlights** | Elevates the day's top story into a clean bento showcase alongside periodic highlights. |
-| 📱 **Installable PWA &amp; Offline Reading** | Installs directly to mobile or desktop home screens with offline caching for the latest briefing. |
-| 📂 **Smart Category Filtering** | Instant filtering across LLMs, Open Source &amp; Code, Scientific Research, AI Tools, and Industry &amp; Funding. |
-| 📰 **Swiss Editorial Design** | High-readability Warm Ivory light mode and Carbon Dark night mode with crisp typographic hierarchy. |
+| 📈 **Trends & Daily Archive** | Dedicated `Trendler` (Day / Week / Month / Year top 20) and `Arşiv` views unlocking 85+ historical daily editions. |
+| 🔥 **Social Radar (YouTube &amp; X)** | Surfaces high-signal AI discussions and launches from social platforms with full editorial context and relevance scoring. |
+| 🏢 **AI Lab &amp; Publisher Emblems** | Vector emblems and dropdown filters for Google/Gemini, OpenAI, Anthropic, Meta, DeepSeek, Apple, Tesla, and leading tech publishers. |
+| 📱 **Installable PWA &amp; Offline Reading** | Installs directly to mobile or desktop home screens with offline caching, TTS voice playback, and local bookmark recovery. |
+| 📰 **Corporate Editorial Design** | High-contrast Alabaster &amp; Marine Navy (`#14284B`) light mode, Slate dark mode, and warm burnt-orange (`#CF4500`) editorial accents. |
 
 ---
 
