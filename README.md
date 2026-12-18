@@ -10,11 +10,11 @@
 
 *An automated AI news and signal platform scanning global and Turkish AI ecosystems 24/7, extracting full articles into crisp Turkish briefings.*
 
-🇬🇧 **English** · 🇹🇷 [**Türkçe**](./README.tr.md)
+**English** · [**Türkçe**](./README.tr.md)
 
 <br/>
 
-<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live%20Platform-aigunluk.vercel.app-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Platform" /></a>&nbsp;<a href="https://github.com/strangerforge/aigunluk/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/aigunluk?style=for-the-badge&color=6366F1&label=Release" alt="Latest Release" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-PWA%20%E2%80%A2%20Web-0070F3?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA & Web" />&nbsp;<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Creator-@strangerforge-181717?style=for-the-badge&logo=github&logoColor=white" alt="Creator" /></a>
+<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live%20Platform-aigunluk.vercel.app-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Platform" /></a>&nbsp;<a href="https://github.com/strangerforge/aigunluk/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/aigunluk?style=for-the-badge&color=6366F1&label=Release" alt="Latest Release" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-PWA%20%E2%80%A2%20Web-0070F3?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA & Web" />
 
 <br/><br/>
 
@@ -24,6 +24,8 @@
 
 ---
 
+> **Pipeline Architecture:** Scheduled GitHub Actions cron workers collect global AI news, YouTube & X signals, extract full source articles, and publish static Turkish briefings to a Vercel Edge PWA.
+>
 > **Repository Scope:** This repository is the official **platform hub, changelog, and issue tracker** for **AI Günlük** (`https://aigunluk.vercel.app`). Source code is maintained privately; please use [Issues](https://github.com/strangerforge/aigunluk/issues) for bug reports, source suggestions, and feature requests.
 
 ---
@@ -68,6 +70,6 @@ Install **AI Günlük** directly from your browser without an app store:
 
 <div align="center">
 
-<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Creator-strangerforge-181717?style=flat-square&logo=github" alt="Creator" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep"><img src="https://img.shields.io/badge/Open%20Source-Engramkeep-10B981?style=flat-square&logo=pypi&logoColor=white" alt="Engramkeep" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz"><img src="https://img.shields.io/badge/Mobile-Niyaz-1B6B4A?style=flat-square&logo=capacitor&logoColor=white" alt="Niyaz" /></a>
+<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Creator-strangerforge-181717?style=flat-square&logo=github" alt="Creator" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep"><img src="https://img.shields.io/badge/Open%20Source-Engramkeep-10B981?style=flat-square&logo=pypi&logoColor=white" alt="Engramkeep" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz"><img src="https://img.shields.io/badge/Mobile-Niyaz-1B6B4A?style=flat-square&logo=capacitor&logoColor=white" alt="Niyaz" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/PWA-DocFix-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="DocFix" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/Mobile-Refik-D4A238?style=flat-square&logo=android&logoColor=white" alt="Refik" /></a>
 
 </div>
