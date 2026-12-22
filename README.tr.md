@@ -63,6 +63,7 @@ AI Günlük'ü uygulama mağazalarına ihtiyaç duymadan doğrudan telefonunuza 
 ## 📝 Geri Bildirim, Sürüm Notları ve Kullanım
 
 - **Sürüm Geçmişi:** [CHANGELOG.md](./CHANGELOG.md) ve [Releases](https://github.com/strangerforge/aigunluk/releases)
+- **İletişim ve Uyar-Kaldır Bildirimleri:** [aigunluk@gmail.com](mailto:aigunluk@gmail.com)
 - **Hata Bildirimi ve Öneriler:** [Issues](https://github.com/strangerforge/aigunluk/issues)
 - **Kullanım Koşulları:** **AI Günlük** ücretsiz erişilebilen kapalı kaynaklı bir web/PWA platformudur. Tüm hakları **@strangerforge**'a aittir.
 

@@ -65,6 +65,7 @@ Install **AI Günlük** directly from your browser without an app store:
 ## 📝 Feedback, Changelog &amp; Terms
 
 - **Changelog:** See [CHANGELOG.md](./CHANGELOG.md) and [Releases](https://github.com/strangerforge/aigunluk/releases).
+- **Contact &amp; Notice-and-Takedown:** [aigunluk@gmail.com](mailto:aigunluk@gmail.com)
 - **Bug Reports &amp; Suggestions:** Open an issue in [Issues](https://github.com/strangerforge/aigunluk/issues).
 - **License &amp; Terms:** **AI Günlük** is free to use on the web as a closed-source platform. All rights reserved by **@strangerforge**.
 
